@@ -12,15 +12,18 @@ limeSurvey调查系统模板修改方法
 `function Q(s, p){`
     `return (p || document).querySelector(s);`
 `};`
+
 `</script>`
 
 
 第2步，在endpage.pstpl最后增加下面代码，可以用来修改欢迎页面的受控类，但是在
 
 ` <script>`
+
      `document.getElementById("tokenmessage").innerHTML="本调查为邀请制，请输入手机号，然后点击继续。";`
      `Q('.col-sm-6.control-label').innerHTML = '手机号码：';`
      `Q('.submit.btn.btn-default.button').style.backgroundColor="#c0a269";`
+
  `</script>`
 
 **二、问题页面修改，例如修改下方按钮颜色**
