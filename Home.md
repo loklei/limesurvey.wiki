@@ -11,13 +11,13 @@
 <script type="text/javascript">
 
  function Q(s, p){
-    `return (p || document).querySelector(s);
+    return (p || document).querySelector(s);
  };
 
 </script>
  ```
 
-###第2步，在endpage.pstpl最后增加下面代码，可以用来修改欢迎页面的受控类，但是在
+第2步，在endpage.pstpl最后增加下面代码，可以用来修改欢迎页面的受控类，但是在
  ```
  <script>
 
