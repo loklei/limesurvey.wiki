@@ -28,7 +28,7 @@
  </script>
  ```
 
-**###二、问题页面修改，例如修改下方按钮颜色**
+###二、问题页面修改，例如修改下方按钮颜色**
  ```
 <script>
    var mychar = document.getElementById("movesubmitbtn");
