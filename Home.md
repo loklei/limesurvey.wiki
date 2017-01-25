@@ -3,7 +3,7 @@
 1、只能用内部样式的方法修改模板可见的HTML
 2、模板不可见的HTML内容类似包含在“ {MOVENEXTBUTTON} ”中的内容，可以用JS的getElementById 或者 querySelector(s) 精确定位到CSS来修改
  ```
-###一、欢迎页面修改**
+###一、欢迎页面修改
 
 第1步，在 startpage.pstpl 的 title 前面增加下方函数
 
@@ -28,7 +28,7 @@
  </script>
  ```
 
-###二、问题页面修改，例如修改下方按钮颜色**
+###二、问题页面修改，例如修改下方按钮颜色
  ```
 <script>
    var mychar = document.getElementById("movesubmitbtn");
